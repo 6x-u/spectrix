@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="prism_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff0080" />
+      <stop offset="50%" style="stop-color:#00d4ff" />
+      <stop offset="100%" style="stop-color:#00ff88" />
+    </linearGradient>
+    <linearGradient id="ray1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff0000" />
+      <stop offset="100%" style="stop-color:#ff000000" />
+    </linearGradient>
+    <linearGradient id="ray2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffaa00" />
+      <stop offset="100%" style="stop-color:#ffaa0000" />
+    </linearGradient>
+    <linearGradient id="ray3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00ff00" />
+      <stop offset="100%" style="stop-color:#00ff0000" />
+    </linearGradient>
+    <linearGradient id="ray4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0088ff" />
+      <stop offset="100%" style="stop-color:#0088ff00" />
+    </linearGradient>
+    <linearGradient id="ray5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#aa00ff" />
+      <stop offset="100%" style="stop-color:#aa00ff00" />
+    </linearGradient>
+    <filter id="g">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="200" height="200" fill="#0a0014" rx="20" />
+  <polygon points="100,35 55,140 145,140" fill="none" stroke="url(#prism_grad)" stroke-width="3" filter="url(#g)" />
+  <line x1="30" y1="90" x2="75" y2="90" stroke="#ffffff" stroke-width="2" opacity="0.8" />
+  <line x1="125" y1="70" x2="175" y2="50" stroke="url(#ray1)" stroke-width="2" opacity="0.9" />
+  <line x1="128" y1="80" x2="178" y2="72" stroke="url(#ray2)" stroke-width="2" opacity="0.9" />
+  <line x1="130" y1="90" x2="180" y2="90" stroke="url(#ray3)" stroke-width="2" opacity="0.9" />
+  <line x1="128" y1="100" x2="178" y2="108" stroke="url(#ray4)" stroke-width="2" opacity="0.9" />
+  <line x1="125" y1="110" x2="175" y2="130" stroke="url(#ray5)" stroke-width="2" opacity="0.9" />
+  <text x="100" y="175" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="url(#prism_grad)" filter="url(#g)">SX</text>
+</svg>

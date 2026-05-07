@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 20">
+  <rect width="160" height="20" rx="3" fill="#333344" />
+  <rect x="60" width="100" height="20" rx="3" fill="#1a8c1a" />
+  <rect x="60" width="4" height="20" fill="#333344" />
+  <text x="32" y="14" text-anchor="middle" font-family="monospace" font-size="10" fill="#ffffff">platform</text>
+  <text x="112" y="14" text-anchor="middle" font-family="monospace" font-size="10" fill="#ffffff">win | linux | android</text>
+</svg>

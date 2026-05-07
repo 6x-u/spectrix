@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectrix"
+version = "1.0.0"
+description = "high performance terminal RGB color engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.6"
+authors = [
+    {name = "MERO", email = "mero@spectrix.dev"},
+]
+keywords = ["terminal", "color", "rgb", "ansi", "gradient", "style", "console"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C++",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Terminals",
+    "Environment :: Console",
+]
+
+[project.urls]
+Source = "https://github.com/6x-u/spectrix"
+Tracker = "https://github.com/6x-u/spectrix/issues"
